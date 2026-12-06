@@ -1,0 +1,54 @@
+nsz — Proprietary Binary License
+
+Copyright (c) 2026 qomputeai inc. All rights reserved.
+
+This repository contains build and release scripts and links to compiled binaries ("the Software")
+published in its GitHub Releases. The source code of the Software is not published and no licence
+to it is granted.
+
+1. Limited grant. qomputeai inc grants you a limited, personal, non-exclusive, non-transferable,
+   non-sublicensable and revocable licence to download, install and run unmodified copies of the
+   binaries published in this repository's Releases, on devices you own or control. No other right
+   is granted, by implication, estoppel or otherwise.
+
+2. Restrictions. Except to the extent applicable law expressly permits it despite this restriction,
+   you may not:
+   (a) copy the Software, other than as needed to install it and keep one backup copy;
+   (b) modify, adapt, translate or create derivative works of the Software;
+   (c) reverse engineer, decompile, disassemble, decrypt, unpack or extract the Software or its
+       encoded container payload, or otherwise attempt to derive its source code, algorithms or
+       key material;
+   (d) bypass, disable or interfere with the Software's code signature, integrity checks or
+       execution lock;
+   (e) distribute, publish, sublicense, sell, rent, lease, lend or host the Software, or make it
+       available to third parties as a service;
+   (f) remove or alter any copyright, licence or attribution notice;
+   (g) use the Software to build, train or benchmark a competing product, or publish benchmark or
+       security-test results about it, without prior written consent of qomputeai inc.
+
+3. Build scripts. The scripts in this repository are published for transparency about how the
+   releases are produced. You may read them. No licence is granted to copy, modify, distribute or
+   run them.
+
+4. Ownership and patents. The Software is licensed, not sold. qomputeai inc and its licensors
+   retain all right, title and interest in it, including all intellectual property rights. The
+   Software may embody inventions that are the subject of patents or patent applications; no
+   patent licence is granted beyond the right to run the binaries under section 1.
+
+5. Termination. This licence ends automatically if you breach it. On termination you must stop
+   using the Software and delete every copy. Sections 2 to 7 survive termination.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. The
+   cryptography in the Software has not been independently audited. You are responsible for keeping
+   your own copies of anything you compress or encrypt with it, and for your private keys.
+
+7. Limitation of liability. TO THE MAXIMUM EXTENT PERMITTED BY LAW, QOMPUTEAI INC SHALL NOT BE
+   LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, OR FOR LOSS OF
+   DATA, PROFITS OR USE, ARISING OUT OF OR RELATED TO THE SOFTWARE, HOWEVER CAUSED. ITS TOTAL
+   LIABILITY SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE SOFTWARE, IF ANY.
+
+8. Export. You must comply with all export and import laws that apply to the Software, which
+   contains encryption.
+
+Permissions beyond this licence require a separate written agreement with qomputeai inc.
